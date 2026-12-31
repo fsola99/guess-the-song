@@ -1,0 +1,9 @@
+{
+  "name": "guess-the-song",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "local": "node scripts/local.js"
+  }
+}

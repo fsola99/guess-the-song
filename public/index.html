@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Qué tema es?</title>
+<meta name="description" content="Suena un tema, el primero que toca responde. Entrá a la sala desde tu celu.">
+<meta property="og:title" content="¿Qué tema es?">
+<meta property="og:description" content="Suena un tema, el primero que toca responde. Entrá a la sala desde tu celu.">
+<meta name="theme-color" content="#ffc72c">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/shrikhand.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="offline" role="status" hidden>Sin conexión. Reintentando…</div>
+<header id="bar" hidden></header>
+<main id="app"><noscript>Para jugar hace falta JavaScript.</noscript></main>
+<dialog id="sheet" aria-label="Sala"></dialog>
+<div id="toast" role="alert" hidden></div>
+<script type="module" src="/app.js"></script>
+</body>
+</html>
