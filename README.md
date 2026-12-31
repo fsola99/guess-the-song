@@ -5,8 +5,8 @@ Juego de adivinar el tema, con salas y botón para cada persona. HTML y JS sin f
 ## Subirlo a Vercel
 
 1. En [vercel.com/new](https://vercel.com/new) importá este repo y tocá **Deploy**. No hay que cambiar nada.
-2. En el proyecto: **Storage** → **Create Database** → **Upstash for Redis**, plan gratis, región São Paulo si aparece. Conectala al proyecto. Las variables se cargan solas.
-3. **Deployments** → menú del último → **Redeploy**, para que tome las variables.
+2. En [vercel.com/marketplace/upstash](https://vercel.com/marketplace/upstash) instalá **Upstash for Redis**, plan gratis, región São Paulo si aparece, y conectala a este proyecto. Las variables se cargan solas.
+3. Volvé a publicar para que las tome: **Deployments** → menú del último → **Redeploy**, o subí cualquier commit.
 
 Compartí la dirección de producción (`tu-proyecto.vercel.app`). Las otras, con letras al azar en el medio, pueden pedir iniciar sesión en Vercel.
 
